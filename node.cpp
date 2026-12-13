@@ -1,25 +1,24 @@
 #include "node.h"
 #include "student.h"
 
-Node::Node(Student *Student)
-{
+Node::Node(Student *newStudent){
+  student = newStudent;
   next = NULL;
 }
 
-Node::~Node()
-{}
+Node::~Node(){
+  delete student;
+  cout << "Node Destructor is called\n";
+}
 
-Node* Node::getNext()
-{
+Node* Node::getNext(){
   return next;
 }
 
-Student *Node::getStudent()
-{
+Student *Node::getStudent() {
   return student;
 }
 
-void Node::setNext(Node* newnext)
-{
+void Node::setNext(Node* newnext){
   next = newnext;
 }

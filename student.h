@@ -3,7 +3,10 @@
 
 #include <iostream>
 #include <cstring>
+#include <iomanip>
 #define STRINGSIZE 20
+
+using namespace std;
 
 class Student
 {
@@ -16,6 +19,8 @@ class Student
  public:
   Student(const char *newfirst, const char *newlast, int newid, float newgpa);
   ~Student();
+  void printStudent(void);
+
 };
 
 #endif
